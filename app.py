@@ -8,7 +8,7 @@ from converter import convert_document, download_file
 from converter.config import SUPPORTED_EXTENSIONS
 
 st.set_page_config(
-    page_title="Document → Original-language HTML",
+    page_title="Pravin's Translator",
     page_icon="📄",
     layout="wide",
 )
