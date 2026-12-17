@@ -1,0 +1,6 @@
+streamlit
+pdfplumber
+requests
+langdetect
+python-docx
+python-pptx
