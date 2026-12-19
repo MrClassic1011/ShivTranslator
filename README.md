@@ -1,6 +1,6 @@
 # Document → Original-language HTML
 
-Too overcome the Google Translate limitionations (for 10MB+ and 300 pages document) A modular Streamlit web application that converts **PDF**, **DOCX**, **PPTX**, and **TXT** documents—either uploaded locally or fetched from a URL—into clean, semantic, **original-language HTML** while preserving tables, paragraph flow, headings, CJK spacing, and right-to-left (RTL) text direction.
+Too overcome the Google Translate limitations (for 10MB+ and 300 pages document): A modular Streamlit web application that converts **PDF**, **DOCX**, **PPTX**, and **TXT** documents—either uploaded locally or fetched from a URL—into clean, semantic, **original-language HTML** while preserving tables, paragraph flow, headings, CJK spacing, and right-to-left (RTL) text direction.
 
 ---
 
