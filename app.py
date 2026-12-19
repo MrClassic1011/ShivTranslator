@@ -92,7 +92,7 @@ def _render_result() -> None:
 
 
 def main() -> None:
-    st.title("Pravin's Translator: Download and Open in the file in Chrome")
+    st.title("Pravin's Translator: Download and Open the file in Chrome")
     st.caption(
         "Right click and translate the document using Google Translate to view it in your preferred language."
         "No OCR supported yet, so scanned PDFs will not work. For scanned PDFs, please use an OCR tool first."
@@ -121,7 +121,7 @@ def main() -> None:
                 if progress_bar and total > 0:
                     progress_bar.progress(current / total, text=f"Converted page {current} / {total}")
 
-            with st.spinner("Reconstructing HTML..."):
+            with st.spinner("Translating..."):
                 html_output, detected_lang, direction = convert_document(
                     tmp_path,
                     ext,
